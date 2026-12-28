@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Create or update release pull request
         id: release
-        uses: googleapis/release-please-action@v5
+        uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config-file: release-please-config.json
@@ -48,7 +48,7 @@ jobs:
           registry-url: https://registry.npmjs.org
 
       - name: Set up Bun
-        uses: oven-sh/setup-bun@v2
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
           bun-version: 1.4.2
 
