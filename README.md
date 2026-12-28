@@ -14,7 +14,7 @@ model judgments into an `allow`, `ask`, or `deny` decision.
 
 For each agent-initiated Bash tool call, demur:
 
-1. Collects the command, working directory, host name, and bounded Git facts.
+1. Collects the command, working directory, requesting host, and bounded Git facts.
 2. Requests six judgments in one TypeSafe System One call:
    - whether the command executes a destructive operation;
    - whether it exposes secrets, credentials, or personal data;
